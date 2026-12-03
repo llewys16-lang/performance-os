@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#07090a;color:#f4f4f5;font-family:Inter,system-ui,sans-serif}
+.fade{animation:f .4s ease both}@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+input,textarea,select{background:#111518;border:1px solid #232a2e;border-radius:12px;padding:10px 12px;width:100%;outline:none}
+input:focus,textarea:focus{border-color:#10b981}
+body{font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+.sheet{animation:s .3s cubic-bezier(.2,.9,.3,1) both}@keyframes s{from{transform:translateY(100%)}to{transform:none}}
+.glow{box-shadow:0 0 60px -20px #10b98166}
